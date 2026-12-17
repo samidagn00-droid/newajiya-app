@@ -1,0 +1,8 @@
+{
+  "appId": "et.mehaber.mewajiya",
+  "appName": "የወርሃዊ መዋጮ መዝገብ",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false
+  }
+}
